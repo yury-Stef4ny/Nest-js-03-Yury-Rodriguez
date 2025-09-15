@@ -1,3 +1,4 @@
-// usuarios.controlador.js
-//  Obtener todos los usuarios
-// Este es controlador  los usuarios.
+// user.controller.js
+// Controlador encargado de manejar la lógica relacionada con los usuarios
+
+// Función para obtener todos los usuarios
